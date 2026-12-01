@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Website for Mortgage brand" />
+    <meta name="author" content="Awesome student" />
+    <title>Ebook</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <%- include('src/templates/menu.html') %>
+    <section class="ebook-hero">
+      <img
+        class="ebook-hero__background"
+        src="/src/img/header_ebook.avif"
+        alt="background"
+      />
+      <div class="ebook-hero__top">
+        <a href="#" class="ebook-hero__logo-white"
+          ><img src="/src/logo/logo-white.png" alt="logo"
+        /></a>
+      </div>
+      <div class="container">
+        <div class="ebook-hero__wrapper">
+          <div class="ebook-hero__img">
+            <img src="/src/img/book.png" alt="book" />
+          </div>
+          <div class="ebook-hero__content">
+            <h1 class="title-h1 ebook-hero__title">
+              9 Things You Must Know About Buying Your First Home
+            </h1>
+            <div class="ebook-hero__info">
+              <div class="ebook-hero__info-author">Scott Johnson</div>
+              <div class="ebook-hero__info-formats">
+                <span class="ebook-hero__info-format">PDF</span>
+                <span class="ebook-hero__info-format">ePUB</span>
+              </div>
+            </div>
+            <div class="ebook-hero__form">
+              <div class="ebook-hero__form-title">About the book</div>
+              <div class="ebook-hero__form-description">
+                So you’re about to get into the world of homeownership. It’s
+                okay...everyone feels lost during this process, but the more
+                preparation you do upfront, the smoother your journey will be.
+              </div>
+              <form action="#" class="ebook-hero__form-form">
+                <input
+                  placeholder="Your Email"
+                  type="email"
+                  class="ebook-hero__form-input"
+                  id="ebook-hero-email"
+                  name="ebook-hero-email"
+                  required
+                />
+                <div class="email-error-message"></div>
+                <div class="check-error-message"></div>
+                <button class="btn-submit ebook-hero__form-btn">
+                  Get the eBook
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="ebook-content">
+      <div class="container">
+        <h2 class="title-h2 title-h2--center">What’s in the report</h2>
+        <div class="ebook-content__items">
+          <div class="ebook-content__item">
+            <div class="ebook-content__item-icon">
+              <img src="/src/icons/rate.svg" alt="Rate" />
+            </div>
+            <div class="ebook-content__item-title">Rate</div>
+            <div class="ebook-content__item-description">
+              Yes. Rate is important, but it’s not everything. Understanding
+              your rate is more important.
+            </div>
+          </div>
+          <div class="ebook-content__item">
+            <div class="ebook-content__item-icon">
+              <img src="/src/icons/relationships.svg" alt="Relationships" />
+            </div>
+            <div class="ebook-content__item-title">Relationships</div>
+            <div class="ebook-content__item-description">
+              Build a solid relationship with a realtor a lender and never look
+              back!
+            </div>
+          </div>
+          <div class="ebook-content__item">
+            <div class="ebook-content__item-icon">
+              <img src="/src/icons/pre-approved.svg" alt="Pre-Approved" />
+            </div>
+            <div class="ebook-content__item-title">Pre-Approved</div>
+            <div class="ebook-content__item-description">
+              Getting pre-approved early will play a key part in finding your
+              dream home.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="author">
+      <div class="container">
+        <h2 class="title-h2 title-h2--center">About author</h2>
+        <div class="author__wrapper">
+          <div class="author__img">
+            <img src="/src/img/justin.png" alt="Justin" />
+          </div>
+          <div class="author__info">
+            <div class="author__info-title">The master mind</div>
+            <div class="author__info-name">Justin</div>
+            <div class="author__info-text">
+              Rates change, but every mortgage journey starts with a
+              relationship. (Pssst...it’s not just about clicking a button)
+            </div>
+            <a
+              href="#"
+              class="play-btn play-btn--name"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="play-btn__inner play-btn__inner--blue"></div>
+              <span class="play-btn__label">Meet Justin</span>
+            </a>
+          </div>
+        </div>
+        <div class="author__cta">
+          <div class="author__cta-content">
+            <h2 class="title-h2">Get started with us</h2>
+            <div class="subtitle author__cta-subtitle">
+              Rates change, but every mortgage journey starts with a
+              relationship. (Pssst...it’s not just about clicking a button)
+            </div>
+            <%- include('src/templates/buttons-cta.html', { withText: false })
+            %>
+          </div>
+          <div class="author__cta-img">
+            <img src="/src/img/author-cta.avif" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <%- include('src/templates/footer.html') %>
+
+    <script type="module" src="/src/js/script.js"></script>
+  </body>
+</html>

@@ -4,6 +4,23 @@ import "swiper/css";
 import "swiper/css/pagination";
 import "/src/sass/style.scss";
 
+const burger = document.querySelector(".burger"),
+  close = document.querySelector(".menu-close"),
+  menu = document.querySelector(".menu"),
+  overlay = document.querySelector(".menu-overlay");
+
+burger.addEventListener("click", () => {
+  menu.classList.add("menu-active");
+  overlay.classList.add("menu-overlay-active");
+  document.body.style.overflow = "hidden";
+});
+
+close.addEventListener("click", () => {
+  menu.classList.remove("menu-active");
+  overlay.classList.remove("menu-overlay-active");
+  document.body.style.overflow = "";
+});
+
 try {
   let verticalSwiper;
 

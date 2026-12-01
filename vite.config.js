@@ -7,11 +7,15 @@ import FullReload from "vite-plugin-full-reload";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
-export default defineConfig({
+export default defineConfig(({ command }) => ({
+  // GitHub Pages serves the site from https://<user>.github.io/Mortgage/
+  base: command === "build" ? "/Mortgage/" : "/",
   build: {
     rollupOptions: {
       input: {
         main: resolve(__dirname, "index.html"),
+        blog: resolve(__dirname, "blog.html"),
+        ebook: resolve(__dirname, "ebook.html"),
       },
     },
   },
@@ -46,4 +50,4 @@ export default defineConfig({
     ViteEjsPlugin(),
     FullReload(["src/templates/**/*.html"]),
   ],
-});
+}));

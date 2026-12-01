@@ -1,0 +1,151 @@
+.ebook-hero {
+  &__background {
+    position: absolute;
+    z-index: -1;
+    width: 100%;
+    height: 540px;
+  }
+  &__top {
+    display: flex;
+  }
+  &__logo-white {
+    img {
+      margin: 29px 0 0 100px;
+    }
+  }
+  &__wrapper {
+    display: flex;
+    gap: 22px;
+    margin-top: 190px;
+  }
+  &__img {
+    width: 540px;
+    transform: translateX(-21px);
+  }
+  &__content {
+    padding-top: 13px;
+    width: 678px;
+  }
+  &__title {
+    width: 435px;
+    color: #fff;
+  }
+  &__info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 11px;
+    width: 100%;
+  }
+  &__info-author {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    color: rgba(255, 255, 255, 0.7);
+  }
+  &__info-formats {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  &__info-format {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    width: 66px;
+    height: 42px;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    color: #fff;
+  }
+  &__form {
+    margin-top: 60px;
+    &-title {
+      font-weight: 700;
+      font-size: 28px;
+      line-height: 100%;
+      color: #342f45;
+    }
+    &-description {
+      margin-top: 22px;
+      width: 480px;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 171%;
+      color: rgba(0, 0, 0, 0.5);
+    }
+    &-form {
+      margin-top: 32px;
+      display: flex;
+    }
+    &-input {
+      border: 1px solid #979797;
+      border-radius: 4px;
+      width: 509px;
+      height: 56px;
+      font-weight: 300;
+      font-size: 16px;
+      color: rgba(0, 0, 0, 0.5);
+      padding: 0 175px 0 19px;
+    }
+  }
+}
+
+.ebook-content {
+  margin-top: 68px;
+  &__items {
+    margin-top: 38px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 39px;
+  }
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    &-icon {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background-color: #fff;
+      box-shadow: 0 27px 58px 0 rgba(25, 78, 96, 0.14);
+    }
+    &-title {
+      position: relative;
+      margin-top: 21px;
+      font-weight: 700;
+      font-size: 28px;
+      line-height: 100%;
+      text-align: center;
+      color: #342f45;
+      &::before {
+        position: absolute;
+        content: "";
+        width: 41px;
+        height: 1px;
+        top: 48px;
+        left: 50%;
+        transform: translateX(-50%);
+        background-color: rgba(151, 151, 151, 0.2);
+      }
+    }
+    &-description {
+      margin-top: 40px;
+      width: 276px;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 171%;
+      text-align: center;
+      color: rgba(0, 0, 0, 0.5);
+    }
+  }
+}

@@ -4,6 +4,8 @@
   flex-direction: column;
   justify-content: space-between;
   border-radius: 4px;
+  max-width: 397px;
+  width: 100%;
   min-height: 266px;
   background-color: #fff;
   box-shadow: 0 27px 58px 0 rgba(25, 78, 96, 0.14);
@@ -44,6 +46,7 @@
   .resource-book,
   .resource-webinar {
     width: 50%;
+    max-width: 100%;
   }
 }
 
@@ -51,5 +54,6 @@
   .resource-book,
   .resource-webinar {
     width: 100%;
+    max-width: 100%;
   }
 }

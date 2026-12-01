@@ -24,6 +24,9 @@
       color: inherit;
       cursor: pointer;
     }
+    address {
+      font-style: normal;
+    }
   }
   &__column {
     &-title {
@@ -45,9 +48,6 @@
         color: rgba(255, 255, 255, 0.7);
       }
     }
-  }
-  &__address {
-    font-style: normal;
   }
   &__additional-info {
     display: flex;
